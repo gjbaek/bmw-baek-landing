@@ -84,7 +84,7 @@
       videos = latest;
       list.replaceChildren(...nodes);
       items = [...list.querySelectorAll('.playlist-item')];
-      document.getElementById('video-count').textContent = `${videos.length} VIDEOS`;
+      document.getElementById('video-count').textContent = `영상 ${videos.length}편`;
       selectVideo(0);
       updated = true;
       feedStatus.textContent = '최근 업로드 순 · 채널과 자동으로 연결됩니다.';

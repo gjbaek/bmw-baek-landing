@@ -14,16 +14,17 @@ def source_link(url, label):
     return f'<a class="source-link" href="{e(url)}" target="_blank" rel="noopener noreferrer">{e(label)} ↗<span class="sr-only"> (새 창)</span></a>'
 
 
-def faq_list(ids, heading='구매 전 자주 묻는 질문', anchor='buying-questions'):
-    rows = ''.join(f'<details id="{anchor}-{key}"><summary>{e(FAQ[key]["question"])}<span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer">{e(FAQ[key]["answer"])}</div></details>' for key in ids)
+def faq_list(ids, heading='구매 전 자주 묻는 질문', anchor='buying-questions', first=()):
+    rows = ''.join(f'<details><summary>{e(q)}<span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer">{e(a)}</div></details>' for q, a in first)
+    rows += ''.join(f'<details id="{anchor}-{key}"><summary>{e(FAQ[key]["question"])}<span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer">{e(FAQ[key]["answer"])}</div></details>' for key in ids)
     return f'<section class="advisor-faq" id="{anchor}"><h2>{e(heading)}</h2><div class="faq-list">{rows}</div></section>'
 
 
-def model_faq(model):
+def model_faq(model, first=()):
     slug = model['slug']
     ids = ['availability', 'colors']
     extra = 'x5-generation' if slug == 'x5' else 'wait-3' if slug in ['3-series', '3-touring', 'i3'] else 'edition' if slug in ['i4', 'x2', '5-series', 'm2', 'm3'] else 'seats' if slug == 'x7' else 'body-style' if slug.startswith('4-') else 'model-year'
-    return faq_list([extra] + ids) + f'<p class="guide-inline-link"><a href="{GUIDE_PATH}">연식·색상·구매 방식 안내 →</a></p>'
+    return faq_list([extra] + ids, first=first) + f'<p class="guide-inline-link"><a href="{GUIDE_PATH}">연식·색상·구매 방식 안내 →</a></p>'
 
 
 def color_section(model):
@@ -56,12 +57,12 @@ def consultation(model):
 
 
 def home_teaser():
-    return f'''<section class="section advisor-guide-teaser"><div class="wrap"><div><p class="kicker">백경재 대리의 구매 가이드</p><h2>연식·색상·좌석,<br>구매 전에 확인하세요.</h2><p>신형 X5와 이전 세대 구분법, 색상별 재고, X7 좌석 구성 등<br>구매 전에 확인할 내용을 정리했습니다.</p><a class="button outline-button" href="{GUIDE_PATH}">구매 가이드 보기 →</a></div><div class="guide-teaser-quote"><span class="editorial-label">백경재 대리의 취향</span><blockquote>“X6는 제가 개인적으로<br>굉장히 좋아하는<br>쿠페형 SUV입니다.”</blockquote><a href="/models/x6/">X6 살펴보기 →</a></div></div></section>'''
+    return f'''<section class="section advisor-guide-teaser"><div class="wrap"><div><p class="kicker">백경재 대리의 구매 가이드</p><h2>견적서 받기 전에<br>알아두면 좋은 것들</h2><p>신형 X5와 이전 세대를 이름으로 구분하는 법,<br>색상에 따라 출고가 달라지는 이유, X7 좌석 고르는 기준.</p><a class="button outline-button" href="{GUIDE_PATH}">구매 가이드 보기 →</a></div><div class="guide-teaser-quote"><span class="editorial-label">백경재 대리의 취향</span><blockquote>“X6는 제가 개인적으로<br>굉장히 좋아하는<br>쿠페형 SUV입니다.”</blockquote><a href="/models/x6/">X6 살펴보기 →</a></div></div></section>'''
 
 
 def buying_guide(models):
     by = {m['slug']: m for m in models}
-    body = f'''<div class="wrap breadcrumb"><a href="/">홈</a><span>/</span><a href="/models/">BMW 라인업</a><span>/</span>구매 가이드</div><article class="wrap buying-guide"><header class="guide-hero"><div><p class="kicker">백경재 대리의 구매 가이드</p><h1>BMW 구매 전,<br>이것부터 확인하세요.</h1><p class="lead">연식 변경과 풀체인지는 무엇이 다를까요?<br>모델 비교부터 색상·좌석 선택까지 정리했습니다.</p><p class="source-note">백경재 대리 · 2026.12.26 업데이트</p></div><img src="/assets/baek-gyeongjae.webp" width="260" height="320" alt="BMW 한남전시장 백경재 대리"></header><nav class="guide-jump-links" aria-label="구매 가이드 목차"><a href="#selection">모델별 체크포인트</a><a href="#taste">백경재 대리의 취향</a><a href="#guide-questions">구매 FAQ</a></nav><div class="guide-principle"><strong>모델을 아직 못 정하셨다면</strong><p>예산과 주로 타실 인원을 알려주세요. 비교할 모델부터 말씀드리겠습니다. 재고와 구매 조건은 문의하실 때 확인합니다.</p></div><section id="selection"><p class="kicker">모델 비교</p><h2>모델별로 확인할 점</h2><div class="selection-grid">'''
+    body = f'''<div class="wrap breadcrumb"><a href="/">홈</a><span>/</span><a href="/models/">BMW 라인업</a><span>/</span>구매 가이드</div><article class="wrap buying-guide"><header class="guide-hero"><div><p class="kicker">백경재 대리의 구매 가이드</p><h1>BMW 구매 가이드</h1><p class="lead">비슷한 모델 사이에서 고르는 기준과<br>견적서 받기 전에 알아둘 것들을 모았습니다.</p><p class="source-note">백경재 대리 · 2026.12.26 업데이트</p></div><img src="/assets/baek-gyeongjae.webp" width="260" height="320" alt="BMW 한남전시장 백경재 대리"></header><nav class="guide-jump-links" aria-label="구매 가이드 목차"><a href="#selection">모델별 체크포인트</a><a href="#taste">백경재 대리의 취향</a><a href="#guide-questions">구매 FAQ</a></nav><div class="guide-principle"><strong>모델을 아직 못 정하셨다면</strong><p>예산과 주로 타실 인원을 알려주세요. 비교할 모델부터 말씀드리겠습니다. 재고와 구매 조건은 문의하실 때 확인합니다.</p></div><section id="selection"><p class="kicker">모델 비교</p><h2>모델별로 확인할 점</h2><div class="selection-grid">'''
     for item in GUIDE['selection']:
         links = ''.join(f'<a href="/models/{slug}/">{e(by[slug]["name"].replace("BMW ",""))} →</a>' for slug in item['models'])
         body += f'<article class="selection-card"><span class="editorial-label">{e(item["label"])}</span><h3>{e(item["title"])}</h3><p>{e(item["description"])}</p><div class="selection-links">{links}</div></article>'

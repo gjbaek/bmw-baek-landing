@@ -23,6 +23,7 @@ def check(condition, message):
 
 pages = {p: BeautifulSoup(p.read_text(), 'html.parser') for p in DIST.rglob('*.html')}
 titles = set()
+descriptions = set()
 urls = set()
 for path, soup in pages.items():
     rel = path.relative_to(DIST)
@@ -35,6 +36,13 @@ for path, soup in pages.items():
     title = soup.title.get_text() if soup.title else ''
     check(title and title not in titles, f'{rel}: missing/duplicate title')
     titles.add(title)
+    meta = soup.select_one('meta[name=description]')
+    desc = meta['content'] if meta else ''
+    check(40 <= len(desc) <= 175, f'{rel}: description length {len(desc)}')
+    check(desc not in descriptions, f'{rel}: duplicate description')
+    descriptions.add(desc)
+    check(len(title) <= 50, f'{rel}: title length {len(title)}')
+    check('{p:' not in soup.get_text() and '{d:' not in soup.get_text(), f'{rel}: unfilled price token')
     if route != '/privacy.html':
         urls.add(ORIGIN + route)
     check('bmw-baek-landing.vercel.app' not in path.read_text(), f'{rel}: old domain')

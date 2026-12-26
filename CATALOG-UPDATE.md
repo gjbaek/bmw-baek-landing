@@ -7,6 +7,8 @@
 - `data/finance.json`: 12월 공식 혜택 10묶음. `slugs`는 혜택을 연결할 모델, `points`는 지원금 외 조건, `photo`는 카드 사진 모델입니다.
 - 혜택 근거: bmw.co.kr 금융 프로모션과 bmwfs.co.kr 프로모션 목록 1~3쪽. 이전 7시리즈, 넥스트 드라이브, 재구매 혜택은 bmwfs 목록에만 있으니 매달 2~3쪽까지 확인합니다. `finance.json`의 `pending`은 공식 확인이 안 된 조건이라 화면에 나오지 않습니다.
 - 인스타그램 주소를 @baek_bmw로 고쳤습니다(2026-12-26 프로필 확인).
+- 검색 최적화(2026-12-26): 페이지 제목과 설명은 `scripts/build-catalog.py`의 `model_meta`가 가격표와 혜택 데이터로 만듭니다. 모델 소개 문장의 `{p:모델:트림}`은 가격, `{d:…}`는 가격 차이로 자동으로 채워집니다. 전체 가격표(`/price/`)와 전시장(`/showroom/`)은 `scripts/landing_pages.py`에 있습니다.
+- 네이버·구글 소유확인 값은 `data/site-verification.json`에 넣고 다시 빌드합니다. 배포한 뒤 `python3 scripts/indexnow.py`를 실행하면 네이버와 빙에 변경을 알립니다.
 - 다음 달에 바꿀 곳: `data/finance.json`, `data/prices.json`, `scripts/site_sections.py`의 `home_sections` 상단 네 줄과 `PROMO_VIDEO`, `scripts/new_model_preview.py`의 메인 버튼 문구, `dist/videos.json`.
 - 유튜브 공개 피드가 이 채널에서 503을 반환해 자동 갱신이 멈춰 있습니다. Vercel에 `YOUTUBE_API_KEY`를 등록하면 공식 API로 다시 갱신됩니다.
 

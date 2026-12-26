@@ -60,7 +60,7 @@ test('live list sorts by upload date, inserts titles as text, and preserves play
   assert.equal(buttons.length, 2);
   assert.equal(buttons[0].dataset.videoId, 'b-wbgk1aP90');
   assert.equal(buttons[0].querySelector('strong').textContent, payload.videos[1].title);
-  assert.equal(app.elements.get('video-count').textContent, '2 VIDEOS');
+  assert.equal(app.elements.get('video-count').textContent, '영상 2편');
   assert.equal(app.elements.get('previous-video').disabled, true);
   await buttons[0].fire('click');
   await settle();

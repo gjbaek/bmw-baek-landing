@@ -16,6 +16,8 @@
 
 ## 페이지
 - [모델별 안내](https://www.bmwgjbaek.com/models/): 신형 X5·7시리즈·iX3 포함 전체 모델 사진과 2026년 12월 공식 가격
+- [BMW 가격표](https://www.bmwgjbaek.com/price/): 2026년 12월 전 모델 트림별 공식 가격과 예산별 모델
+- [BMW 한남 전시장](https://www.bmwgjbaek.com/showroom/): 위치, 운영시간(매일 09:00–20:00), 시승 신청 방법
 - [신형 3시리즈·i3 미리보기](https://www.bmwgjbaek.com/stories/new-3-series/): 공개된 외관·실내 사진. 국내 출시 예정, 출시일·가격 미정(2026.12.26 확인)
 - [BMW 구매 가이드](https://www.bmwgjbaek.com/guides/bmw-selection/): 백경재 대리의 모델 선택·색상 취향과 구매 FAQ
 - [이달의 구매 혜택](https://www.bmwgjbaek.com/finance/): 적용 기간을 표시한 모델별 리스·할부 지원 조건

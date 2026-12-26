@@ -3,8 +3,8 @@
     "slug": "1-series",
     "name": "BMW 1시리즈",
     "category": "컴팩트",
-    "tagline": "도심 주행용 5도어 해치백",
-    "description": "120과 M135 xDrive를 고를 수 있는 해치백입니다. 두 모델은 구동 방식과 주행 성격이 다르므로, 차체 크기만 보고 고르기보다 시승 후 비교하는 게 좋습니다.",
+    "tagline": "120과 M135, 5도어 해치백",
+    "description": "{p:1-series:120}으로 시작합니다. {period} BMW 가격표에서 가장 낮은 가격입니다. M 스포츠를 고르면 {d:1-series:120:1-series:120 M 스포츠} 비싸지고, 고성능 M135 xDrive는 {p:1-series:M135 xDrive}입니다.",
     "variants": [
       {
         "id": "51ge",
@@ -35,8 +35,8 @@
     "slug": "2-active-tourer",
     "name": "BMW 2시리즈 액티브 투어러",
     "category": "컴팩트",
-    "tagline": "짐을 자주 싣는 분을 위한 MPV",
-    "description": "짐을 싣고 내리는 일이 잦다면 적재공간부터 보세요. 같은 2시리즈인 그란 쿠페와는 차체 형태가 다른 MPV입니다.",
+    "tagline": "트렁크 최대 1,455L, 컴팩트 MPV",
+    "description": "키가 큰 차체라 아이를 태우고 짐을 싣기 편한 2시리즈입니다. 220i 한 가지 엔진에 럭셔리와 M 스포츠 디자인 두 트림이 있고, 가격 차이는 {d:2-active-tourer:220i 럭셔리:2-active-tourer:220i M 스포츠 디자인}입니다.",
     "variants": [
       {
         "id": "81bx",
@@ -81,8 +81,8 @@
     "slug": "2-gran-coupe",
     "name": "BMW 2시리즈 그란 쿠페",
     "category": "컴팩트",
-    "tagline": "뒷문이 있는 4도어 쿠페",
-    "description": "쿠페 형태를 좋아하지만 뒷문도 필요한 분이 비교할 모델입니다. 220과 M235 xDrive 등 트림을 고르기 전에 뒷좌석에 직접 타보세요.",
+    "tagline": "뒷문이 있는 컴팩트 쿠페",
+    "description": "쿠페처럼 낮은 지붕에 뒷문을 단 모델입니다. 220은 {p:2-gran-coupe:220 M 스포츠 디자인}부터, 고성능 M235 xDrive는 {p:2-gran-coupe:M235 xDrive 프로}입니다. 지붕이 낮은 만큼 뒷좌석 머리 공간은 직접 앉아보고 정하세요.",
     "variants": [
       {
         "id": "61gg",
@@ -123,8 +123,8 @@
     "slug": "2-coupe",
     "name": "BMW 2시리즈 쿠페",
     "category": "컴팩트",
-    "tagline": "M240i xDrive 2도어 쿠페",
-    "description": "M240i xDrive 쿠페는 문이 두 개인 모델입니다. 같은 2시리즈라도 그란 쿠페나 액티브 투어러와 차체 구조가 다릅니다.",
+    "tagline": "M240i xDrive, 2도어 쿠페",
+    "description": "국내 가격표에는 M240i xDrive 쿠페 프로 한 트림이 있습니다. 가격은 {p:2-coupe:M240i xDrive 쿠페 프로}이고, M2 쿠페보다 {d:2-coupe:M240i xDrive 쿠페 프로:m2:M2 쿠페} 낮습니다.",
     "variants": [
       {
         "id": "51cm",
@@ -145,8 +145,8 @@
     "slug": "3-series",
     "name": "BMW 3시리즈 세단",
     "category": "세단",
-    "tagline": "가솔린·디젤·M340i를 고르는 세단",
-    "description": "3시리즈는 가솔린·디젤과 M340i로 나뉩니다. 출퇴근 거리와 장거리 운행 비중을 기준으로 비교할 수 있습니다. 완전변경된 신형 3시리즈는 출시 예정이며 국내 가격은 아직 나오지 않았습니다.",
+    "tagline": "320i부터 M340i까지",
+    "description": "320i가 {p:3-series:320i}, 320d가 {p:3-series:320d}입니다. 디젤이 {d:3-series:320i:3-series:320d} 비싸니 장거리를 얼마나 다니는지로 고르면 쉽습니다. 320d에는 사륜구동 xDrive도 있습니다. 완전변경된 신형 3시리즈는 출시 예정이고 국내 가격은 아직 나오지 않았습니다.",
     "variants": [
       {
         "id": "11ff",
@@ -187,8 +187,8 @@
     "slug": "3-touring",
     "name": "BMW 3시리즈 투어링",
     "category": "투어링",
-    "tagline": "짐 공간이 필요할 때, 3시리즈 투어링",
-    "description": "유모차나 여행 가방을 자주 싣는다면 3시리즈 세단과 적재 방식을 비교하세요. 뒷좌석을 사용하는 상태에서도 짐이 들어가는지 확인하는 게 좋습니다.",
+    "tagline": "3시리즈에 짐 공간을 더한 왜건",
+    "description": "3시리즈 세단의 앞모습에 왜건 차체를 얹은 모델입니다. 320i 투어링은 {p:3-touring:320i 투어링}으로, 같은 엔진의 세단보다 {d:3-series:320i:3-touring:320i 투어링} 비쌉니다. SUV의 높은 차체는 싫은데 짐이 많은 분께 맞습니다.",
     "variants": [
       {
         "id": "61cy",
@@ -229,8 +229,8 @@
     "slug": "4-coupe",
     "name": "BMW 4시리즈 쿠페",
     "category": "쿠페",
-    "tagline": "420i·M440i xDrive 2도어 쿠페",
-    "description": "420i와 M440i xDrive 등을 비교할 수 있는 두 도어 모델입니다. 뒷좌석 사용이 잦다면 4시리즈 그란 쿠페도 비교해 보세요.",
+    "tagline": "420i와 M440i, 2도어 쿠페",
+    "description": "420i M 스포츠 프로가 {p:4-coupe:420i 쿠페 M 스포츠 프로}, M440i xDrive 프로가 {p:4-coupe:M440i xDrive 쿠페 프로}입니다. 같은 420i M 스포츠 프로를 뒷문이 있는 그란 쿠페로 고르면 {d:4-gran-coupe:420i 그란 쿠페 M 스포츠 프로:4-coupe:420i 쿠페 M 스포츠 프로} 낮아집니다.",
     "variants": [
       {
         "id": "21da",
@@ -267,8 +267,8 @@
     "slug": "4-gran-coupe",
     "name": "BMW 4시리즈 그란 쿠페",
     "category": "쿠페",
-    "tagline": "4시리즈 디자인에 뒷문을 더한 모델",
-    "description": "쿠페 형태에 뒷문이 있는 모델입니다. 세단과 비교할 때는 뒷좌석에 타고 내리기 편한지, 트렁크가 어떻게 열리는지 확인하세요.",
+    "tagline": "뒷문이 있는 4시리즈",
+    "description": "420i M 스포츠 프로 한 트림이고 가격은 {p:4-gran-coupe:420i 그란 쿠페 M 스포츠 프로}입니다. 같은 트림의 쿠페보다 {d:4-gran-coupe:420i 그란 쿠페 M 스포츠 프로:4-coupe:420i 쿠페 M 스포츠 프로} 낮고 뒷문이 있어 4시리즈 중 매일 타기 가장 편한 형태입니다.",
     "variants": [
       {
         "id": "41fb",
@@ -295,8 +295,8 @@
     "slug": "4-convertible",
     "name": "BMW 4시리즈 컨버터블",
     "category": "쿠페",
-    "tagline": "지붕을 열 수 있는 4시리즈",
-    "description": "지붕을 열고 달릴 수 있는 4시리즈입니다. 열었을 때와 닫았을 때의 짐 공간, 실내 소음을 각각 확인하세요.",
+    "tagline": "지붕이 열리는 4시리즈",
+    "description": "420i 컨버터블은 {p:4-convertible:420i 컨버터블 M 스포츠}부터입니다. 지붕을 접으면 트렁크 공간이 줄어드니, 자주 싣는 짐이 있다면 지붕을 연 상태에서 확인하는 게 좋습니다.",
     "variants": [
       {
         "id": "21db",
@@ -333,8 +333,8 @@
     "slug": "5-series",
     "name": "BMW 5시리즈 세단",
     "category": "세단",
-    "tagline": "가솔린·디젤·플러그인 하이브리드 세단",
-    "description": "5시리즈는 가솔린·디젤·플러그인 하이브리드 중에서 고를 수 있습니다. 평소 주행 거리와 충전 가능 여부, 필요한 옵션을 기준으로 트림을 비교하세요.",
+    "tagline": "520i부터 550e까지",
+    "description": "가장 많이 비교하는 520i는 {p:5-series:520i}, M 스포츠는 {p:5-series:520i M 스포츠}입니다. 530i xDrive로 올리면 사륜구동과 더 높은 출력을 얻는 대신 {d:5-series:520i:5-series:530i xDrive} 비싸집니다. 디젤 523d와 플러그인 하이브리드 530e·550e도 고를 수 있습니다.",
     "variants": [
       {
         "id": "51fj",
@@ -435,7 +435,7 @@
     "name": "BMW 8시리즈 쿠페",
     "category": "쿠페",
     "tagline": "M850i xDrive 2도어 쿠페",
-    "description": "M850i xDrive 쿠페는 두 도어 모델입니다. 운전석뿐 아니라 평소 주차할 곳에서 문을 충분히 열 수 있는지도 확인하세요.",
+    "description": "{period} 공식 가격표에는 없는 모델입니다. 남은 차량이 있는지 먼저 알아봐 드리겠습니다. 가격표에 있는 M850i 그란 쿠페와 비교해 보셔도 좋습니다.",
     "variants": [
       {
         "id": "bc41",
@@ -457,7 +457,7 @@
     "name": "BMW 8시리즈 그란 쿠페",
     "category": "쿠페",
     "tagline": "뒷문이 있는 8시리즈",
-    "description": "M850i xDrive 그란 쿠페는 동승자가 있을 때 8시리즈 쿠페와 비교할 모델입니다. 문 개수와 뒷좌석 접근 방식이 다릅니다.",
+    "description": "{period} 가격표에는 M850i xDrive 그란 쿠페 한 트림이 {p:8-gran-coupe:M850i xDrive 그란 쿠페 M 퍼포먼스}으로 올라와 있습니다. 8시리즈 쿠페와 달리 뒷문이 있어 동승자가 있을 때 편합니다.",
     "variants": [
       {
         "id": "gv81",
@@ -478,8 +478,8 @@
     "slug": "z4",
     "name": "BMW Z4 로드스터",
     "category": "쿠페",
-    "tagline": "sDrive20i·M40i 로드스터",
-    "description": "Z4는 두 사람이 타는 로드스터입니다. sDrive20i와 M40i를 비교하고, 평소 싣는 짐이 들어갈지도 확인하세요.",
+    "tagline": "지붕이 열리는 2인승 로드스터",
+    "description": "sDrive20i M 스포츠가 {p:z4:Z4 sDrive20i M 스포츠}, 6기통 M40i가 {p:z4:Z4 M40i}입니다. 두 사람이 타는 차라 짐 공간이 크지 않습니다. 골프백이나 캐리어를 싣는다면 가져와서 넣어보세요.",
     "variants": [
       {
         "id": "hf71",
@@ -516,8 +516,8 @@
     "slug": "x1",
     "name": "BMW X1",
     "category": "SUV",
-    "tagline": "가솔린·디젤·M35i를 고르는 SUV",
-    "description": "X1은 가솔린·디젤과 M35i 등으로 나뉩니다. 전기차를 고려한다면 iX1을 비교하고, 주차 공간과 뒷좌석도 확인하세요.",
+    "tagline": "디젤·가솔린·M35i, 컴팩트 SUV",
+    "description": "BMW SUV 중 가장 낮은 가격에 시작합니다. 디젤 sDrive18d가 {p:x1:X1 sDrive18d xLine}, 사륜구동 가솔린 xDrive20i가 {p:x1:X1 xDrive20i xLine}입니다. 집에서 충전할 수 있다면 {p:ix1:iX1 eDrive20 xLine}인 전기차 iX1도 같은 예산에서 비교됩니다.",
     "variants": [
       {
         "id": "51ee",
@@ -558,8 +558,8 @@
     "slug": "x2",
     "name": "BMW X2",
     "category": "SUV",
-    "tagline": "쿠페 형태의 컴팩트 SUV",
-    "description": "X1과 X2는 차체 형태가 다릅니다. 디자인을 비교한 뒤 뒷좌석 머리 공간과 짐을 싣는 입구도 확인하세요.",
+    "tagline": "X1보다 날렵한 쿠페형 SUV",
+    "description": "X1과 뼈대를 나누는 쿠페형 SUV입니다. xDrive20i M 스포츠끼리 비교하면 X1보다 {d:x1:X1 xDrive20i M 스포츠:x2:X2 xDrive20i M 스포츠} 비쌉니다. 뒷좌석 머리 공간은 X1이 유리하니 두 차에 번갈아 앉아보세요.",
     "variants": [
       {
         "id": "41gm",
@@ -596,8 +596,8 @@
     "slug": "x3",
     "name": "BMW X3",
     "category": "SUV",
-    "tagline": "가솔린·디젤·M50을 고르는 SUV",
-    "description": "X3는 가솔린·디젤과 M50 등을 비교할 수 있습니다. 가족이 자주 탄다면 뒷좌석 승차감, 카시트 자리와 짐 공간을 확인하세요.",
+    "tagline": "가솔린·디젤·M50, 중형 SUV",
+    "description": "X3 20 xDrive가 {p:x3:X3 20 xDrive}, 디젤 20d xDrive가 {p:x3:X3 20d xDrive}입니다. M 스포츠를 고르면 가솔린 기준 {d:x3:X3 20 xDrive:x3:X3 20 xDrive M 스포츠} 비싸집니다. 고성능 M50 xDrive는 {p:x3:X3 M50 xDrive 프로}입니다.",
     "variants": [
       {
         "id": "41gp",
@@ -638,8 +638,8 @@
     "slug": "x4",
     "name": "BMW X4",
     "category": "SUV",
-    "tagline": "쿠페 형태의 SUV",
-    "description": "X4는 쿠페 형태의 SUV입니다. 뒷좌석 공간을 직접 확인하고, 관심 연식과 트림의 판매·출고 가능 여부는 상담 시 문의해 주세요.",
+    "tagline": "쿠페형 중형 SUV",
+    "description": "가솔린 xDrive20i M 스포츠 프로가 {p:x4:X4 xDrive20i M 스포츠 프로}, 디젤 xDrive20d M 스포츠가 {p:x4:X4 xDrive20d M 스포츠}입니다. 원하는 색상이 있다면 남은 차량부터 확인하는 게 빠릅니다.",
     "variants": [
       {
         "id": "21dt",
@@ -749,8 +749,8 @@
     "slug": "x6",
     "name": "BMW X6",
     "category": "SUV",
-    "tagline": "X5와 비교할 쿠페형 SUV",
-    "description": "X6와 X5는 차체 형태가 다릅니다. 두 모델의 뒷좌석, 적재공간과 운전석 시야를 직접 비교하세요.",
+    "tagline": "쿠페 지붕선의 대형 SUV",
+    "description": "이전 세대 X5와 비교하면 같은 xDrive30d M 스포츠 기준 {d:x5:X5 xDrive30d M 스포츠:x6:X6 xDrive30d M 스포츠} 비쌉니다. 지붕이 뒤로 낮아지는 모양이라 뒷좌석 머리 공간과 후방 시야가 X5와 다릅니다. 고성능 M60i xDrive는 {p:x6:X6 M60i xDrive 프로}입니다.",
     "variants": [
       {
         "id": "31ex",
@@ -797,8 +797,8 @@
     "slug": "x7",
     "name": "BMW X7",
     "category": "SUV",
-    "tagline": "6인승·7인승을 확인할 대형 SUV",
-    "description": "X7은 트림과 좌석 구성을 확인하고 고르는 모델입니다. 몇 명이 주로 타는지, 각 좌석을 사용한 상태에서 짐은 얼마나 실을지 생각해 보세요.",
+    "tagline": "6인승·7인승 대형 SUV",
+    "description": "3열까지 갖춘 BMW의 가장 큰 SUV입니다. 같은 트림이면 6인승이 7인승보다 {d:x7:X7 xDrive40i M 스포츠 (7인승):x7:X7 xDrive40i M 스포츠 (6인승)} 비쌉니다. 2열을 독립 시트로 쓰려면 6인승, 한 명이라도 더 태워야 하면 7인승입니다. 디젤 40d와 가솔린 40i의 차이는 {d:x7:X7 xDrive40i M 스포츠 (7인승):x7:X7 xDrive40d M 스포츠 (7인승)}입니다.",
     "variants": [
       {
         "id": "21em",
@@ -839,8 +839,8 @@
     "slug": "ix1",
     "name": "BMW iX1",
     "category": "전기차",
-    "tagline": "X1과 비교할 전기 SUV",
-    "description": "X1 계열의 전기 SUV입니다. 집이나 직장에서 충전할 수 있는지 확인한 뒤 평소 주행 거리에 맞춰 비교하세요.",
+    "tagline": "X1의 전기차 모델",
+    "description": "eDrive20 xLine이 {p:ix1:iX1 eDrive20 xLine}, M 스포츠가 {p:ix1:iX1 eDrive20 M 스포츠}입니다. 가솔린 X1 xDrive20i xLine과 가격 차이가 {d:x1:X1 xDrive20i xLine:ix1:iX1 eDrive20 xLine}이라, 집이나 회사에서 충전할 수 있는지가 선택 기준이 됩니다.",
     "variants": [
       {
         "id": "11hm",
@@ -861,8 +861,8 @@
     "slug": "ix2",
     "name": "BMW iX2",
     "category": "전기차",
-    "tagline": "쿠페 형태의 전기 SUV",
-    "description": "iX1과 비교할 수 있는 전기 SUV입니다. 차체 형태에 따라 뒷좌석과 적재공간이 어떻게 다른지 확인하세요.",
+    "tagline": "쿠페형 컴팩트 전기 SUV",
+    "description": "eDrive20 M 스포츠 프로 한 트림이고 가격은 {p:ix2:iX2 eDrive20 M 스포츠 프로}입니다. iX1보다 지붕이 낮은 쿠페형이라 디자인은 iX2, 뒷좌석 공간은 iX1이 유리합니다.",
     "variants": [
       {
         "id": "71gn",
@@ -906,8 +906,8 @@
     "slug": "ix",
     "name": "BMW iX",
     "category": "전기차",
-    "tagline": "xDrive·M70을 비교하는 전기 SUV",
-    "description": "iX는 xDrive와 M70 xDrive 등으로 나뉩니다. 모델 소개와 금융 안내에 쓰인 예시 트림이 다를 수 있으므로, 견적의 정확한 트림명을 확인하세요.",
+    "tagline": "xDrive45·60·M70, 대형 전기 SUV",
+    "description": "xDrive45 M 스포츠가 {p:ix:iX xDrive45 M 스포츠}, xDrive60 M 스포츠 프로가 {p:ix:iX xDrive60 M 스포츠 프로}, M70 xDrive가 {p:ix:iX M70 xDrive}입니다. 트림 사이 가격 차이가 커서 출력보다 필요한 주행거리와 사양을 먼저 정하는 게 좋습니다.",
     "variants": [
       {
         "id": "51cf",
@@ -948,8 +948,8 @@
     "slug": "i4",
     "name": "BMW i4 그란 쿠페",
     "category": "전기차",
-    "tagline": "그란 쿠페 형태의 전기차",
-    "description": "4시리즈 그란 쿠페와 전기차 사이에서 고민할 때 비교할 모델입니다. 충전할 장소를 확인하고 뒷좌석과 트렁크 공간도 직접 보세요.",
+    "tagline": "뒷문이 있는 쿠페형 전기차",
+    "description": "eDrive40 M 스포츠가 {p:i4:i4 eDrive40 M 스포츠}, 고성능 M60 xDrive 프로가 {p:i4:i4 M60 xDrive 프로}입니다. 차체는 4시리즈 그란 쿠페와 닮았고, 같은 M 스포츠 프로끼리는 i4가 {d:4-gran-coupe:420i 그란 쿠페 M 스포츠 프로:i4:i4 eDrive40 M 스포츠 프로} 비쌉니다.",
     "variants": [
       {
         "id": "61hd",
@@ -986,8 +986,8 @@
     "slug": "i5",
     "name": "BMW i5",
     "category": "전기차",
-    "tagline": "5시리즈와 비교할 전기 세단",
-    "description": "5시리즈를 보고 있고 충전도 가능하다면 i5를 비교할 수 있습니다. 주행 거리와 충전할 장소를 기준으로 구매 조건을 확인하세요.",
+    "tagline": "5시리즈 전기차",
+    "description": "eDrive40이 {p:i5:i5 eDrive40}으로, 플러그인 하이브리드 530e보다 {d:i5:i5 eDrive40:5-series:530e} 낮습니다. 520i와는 {d:5-series:520i:i5:i5 eDrive40} 차이입니다. 집이나 회사에서 충전할 수 있다면 5시리즈와 같은 자리에서 비교해 보세요.",
     "variants": [
       {
         "id": "61hg",
@@ -1093,7 +1093,7 @@
     "name": "BMW M2 쿠페",
     "category": "M",
     "tagline": "2도어 M 쿠페",
-    "description": "M2와 M240i 쿠페를 비교한다면 승차감과 뒷좌석 사용도 확인하세요. 매일 탈 차인지, 주말에 주로 탈 차인지에 따라 중요하게 볼 부분이 달라집니다.",
+    "description": "{p:m2:M2 쿠페}으로 M 전용 모델 가운데 가격이 가장 낮습니다. M240i xDrive 쿠페보다 {d:2-coupe:M240i xDrive 쿠페 프로:m2:M2 쿠페} 비쌉니다. 매일 탈 차라면 M240i도 함께 타보세요.",
     "variants": [
       {
         "id": "21dm",
@@ -1115,7 +1115,7 @@
     "name": "BMW M3 세단",
     "category": "M",
     "tagline": "4도어 M 세단",
-    "description": "네 개의 문이 필요한 분이 비교할 M 모델입니다. 가족도 타는 차라면 운전석뿐 아니라 뒷좌석 승차감도 확인하세요.",
+    "description": "{period} 가격표에는 M3 컴페티션 M xDrive가 {p:m3:M3 컴페티션 M xDrive}으로 올라와 있습니다. 투어링과의 가격 차이는 {d:m3:M3 컴페티션 M xDrive:m3-touring:M3 컴페티션 M xDrive 투어링}뿐이라 짐이 많다면 투어링도 후보입니다.",
     "variants": [
       {
         "id": "31hj",
@@ -1136,8 +1136,8 @@
     "slug": "m3-touring",
     "name": "BMW M3 투어링",
     "category": "M",
-    "tagline": "짐 공간을 넓힌 M3 투어링",
-    "description": "M3 세단이나 M340i 투어링과 비교할 모델입니다. 뒷좌석을 사용하는 상태에서 자주 싣는 짐이 들어갈지 확인하세요.",
+    "tagline": "짐 공간을 넓힌 M3",
+    "description": "M3 세단보다 {d:m3:M3 컴페티션 M xDrive:m3-touring:M3 컴페티션 M xDrive 투어링} 비싼 {p:m3-touring:M3 컴페티션 M xDrive 투어링}입니다. M3의 주행 성능에 왜건의 짐 공간을 더한 모델입니다.",
     "variants": [
       {
         "id": "21gb",
@@ -1159,7 +1159,7 @@
     "name": "BMW M4 쿠페",
     "category": "M",
     "tagline": "2도어 M 쿠페",
-    "description": "두 도어 쿠페 형태의 M 모델입니다. 뒷좌석에 타는 방식과 일상 승차감, 주차할 때 문을 열 공간을 확인하세요.",
+    "description": "M4 컴페티션 M xDrive가 {p:m4:M4 컴페티션 M xDrive}입니다. 뒷문이 필요하면 M3, 지붕을 열고 싶으면 {d:m4:M4 컴페티션 M xDrive:m4-convertible:M4 컴페티션 M xDrive 컨버터블} 비싼 M4 컨버터블이 있습니다.",
     "variants": [
       {
         "id": "31hk",
@@ -1180,8 +1180,8 @@
     "slug": "m4-convertible",
     "name": "BMW M4 컨버터블",
     "category": "M",
-    "tagline": "지붕을 열 수 있는 M4",
-    "description": "M4 컨버터블은 지붕을 열고 달릴 수 있는 M 모델입니다. 지붕 작동 방식과 열었을 때의 짐 공간을 확인하세요.",
+    "tagline": "지붕이 열리는 M4",
+    "description": "{p:m4-convertible:M4 컴페티션 M xDrive 컨버터블}으로 M4 쿠페보다 {d:m4:M4 컴페티션 M xDrive:m4-convertible:M4 컴페티션 M xDrive 컨버터블} 비쌉니다. 지붕을 열었을 때와 닫았을 때의 실내 소음을 시승에서 비교해 보세요.",
     "variants": [
       {
         "id": "41ba",
@@ -1203,7 +1203,7 @@
     "name": "BMW M5 세단",
     "category": "M",
     "tagline": "플러그인 하이브리드 M 세단",
-    "description": "M5는 플러그인 하이브리드 세단입니다. 필요한 옵션 외에 평소 충전할 장소와 동승자의 승차감도 확인하세요.",
+    "description": "{p:m5:M5}입니다. 충전해서 쓰는 플러그인 하이브리드라 집이나 회사에 충전기가 있으면 장점이 커집니다. 투어링은 {d:m5:M5:m5-touring:M5 투어링} 비쌉니다.",
     "variants": [
       {
         "id": "81fk",
@@ -1224,8 +1224,8 @@
     "slug": "m5-touring",
     "name": "BMW M5 투어링",
     "category": "M",
-    "tagline": "플러그인 하이브리드 M 투어링",
-    "description": "M5의 플러그인 하이브리드 구성에 투어링 차체를 적용한 모델입니다. 가족이 모두 탄 상태에서 필요한 짐 공간을 확인하세요.",
+    "tagline": "플러그인 하이브리드 M 왜건",
+    "description": "{p:m5-touring:M5 투어링}으로 M5 세단보다 {d:m5:M5:m5-touring:M5 투어링} 비쌉니다. 가족과 짐을 모두 태우는 M을 찾는다면 비교할 모델입니다.",
     "variants": [
       {
         "id": "81gv",
@@ -1247,7 +1247,7 @@
     "name": "BMW XM 레이블",
     "category": "M",
     "tagline": "플러그인 하이브리드 M SUV",
-    "description": "XM 레이블은 플러그인 하이브리드 SUV입니다. 차체 크기에 맞는 주차 공간과 충전 여건을 확인하세요.",
+    "description": "XM 레이블 한 트림이고 가격은 {p:xm:XM 레이블}입니다. BMW에서 가장 큰 SUV 축에 드니 주차장 진입로와 주차면부터 확인하세요.",
     "variants": [
       {
         "id": "31cs",
@@ -1269,7 +1269,7 @@
     "name": "BMW X5 M",
     "category": "M",
     "tagline": "X5 M 컴페티션",
-    "description": "X5나 M60i와 비교할 수 있는 M 모델입니다. 가족도 함께 탈 차라면 뒷좌석 승차감까지 확인하세요.",
+    "description": "{p:x5-m:X5 M 컴페티션}입니다. 이전 세대 X5 M60i xDrive 프로보다 {d:x5:X5 M60i xDrive 프로:x5-m:X5 M 컴페티션} 비쌉니다. 가족도 타는 차라면 뒷좌석 승차감까지 비교해 보세요.",
     "variants": [
       {
         "id": "11et",
@@ -1291,7 +1291,7 @@
     "name": "BMW X6 M",
     "category": "M",
     "tagline": "X6 M 컴페티션",
-    "description": "X6 M 컴페티션은 쿠페형 SUV 차체의 M 모델입니다. X6·M60i와 비교하며 주행 성격과 뒷좌석 공간을 확인하세요.",
+    "description": "{p:x6-m:X6 M 컴페티션}으로 X5 M보다 {d:x5-m:X5 M 컴페티션:x6-m:X6 M 컴페티션} 비쌉니다. X6 M60i xDrive 프로는 {p:x6:X6 M60i xDrive 프로}입니다.",
     "variants": [
       {
         "id": "21et",
