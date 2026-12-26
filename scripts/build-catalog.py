@@ -3,7 +3,7 @@
 from pathlib import Path
 from html import escape as e
 from urllib.parse import quote
-from site_sections import header, lineup_hub, category_pages, finance_body, home_sections, comment_block
+from site_sections import header, lineup_hub, category_pages, finance_body, home_sections, comment_block, price_section, price_from, model_video, upcoming_section, CHECKED, PRICES
 from advisor_content import GUIDE_PATH, buying_guide, model_faq, color_section, edition_cards, consultation, FAQ
 from new_model_preview import PREVIEW_PATH, ASSETS, PRESS_SOURCE, home_hero, preview_body, model_preview_link
 import json
@@ -52,17 +52,22 @@ def write_page(path, html):
     target.write_text(html)
 
 
+def status_badge(m):
+    status = m.get('status')
+    return f'<span class="car-status{" soon" if status == "출시 예정" else ""}">{status}</span>' if status else ''
+
+
 def card(m):
     v = m['variants'][0]
     names = ' '.join(v['name'] for v in m['variants'] + m.get('additionalVariants', []))
-    return f'''<article class="car-card" data-category="{m['category']}" data-search="{e(m['name'] + ' ' + names)}"><a href="/models/{m['slug']}/"><div class="car-card-heading"><span class="car-category">{m['category']}</span><span class="car-count">대표 구성 {len(m['variants'])}종</span></div><h3>{e(m['name'].replace('BMW ', ''))}</h3><div class="car-card-photo"><img src="{v['image']}" width="1128" height="921" alt="{e(v['name'])} 외관" loading="lazy" decoding="async"></div><p>{e(m['tagline'])}</p><span class="car-card-link">모델 보기 <span aria-hidden="true">↗</span></span></a></article>'''
+    return f'''<article class="car-card" data-category="{m['category']}" data-search="{e(m['name'] + ' ' + names)}"><a href="/models/{m['slug']}/"><div class="car-card-heading"><span class="car-category">{m['category']}</span>{status_badge(m)}</div><h3>{e(m['name'].replace('BMW ', ''))}</h3><div class="car-card-photo"><img src="{v['image']}" width="1128" height="921" alt="{e(v['name'])} 외관" loading="lazy" decoding="async"></div><p>{e(m['tagline'])}</p><p class="car-price">{price_from(m["slug"]) or ("국내 가격 미정" if m["slug"] == "i3" else "가격 문의")}</p><span class="car-card-link">모델 보기 <span aria-hidden="true">↗</span></span></a></article>'''
 
 
 def catalog():
     filters = ''.join(f'<button type="button" data-filter="{c}" aria-pressed="{str(i == 0).lower()}">{c}</button>' for i, c in enumerate(CATEGORIES))
-    body = f'''<section class="catalog-intro wrap"><p class="kicker">백경재 대리의 모델 안내</p><h1>BMW 전체 모델</h1><p class="lead">1시리즈부터 액티브 투어러, 투어링, BMW M까지.<br>모델을 누르면 사진과 트림, 구매 전 확인할 점을 볼 수 있습니다.</p></section><section class="wrap catalog-list" aria-labelledby="catalog-heading"><div class="catalog-toolbar"><h2 id="catalog-heading">BMW 모델 목록</h2><label class="model-search"><span class="sr-only">모델 검색</span><input type="search" id="model-search" placeholder="모델명 검색 · 예: 액티브 투어러" autocomplete="off"></label></div><div class="catalog-filters" aria-label="차체별 필터">{filters}</div><p class="result-count" id="result-count" role="status">{len(MODELS)}개 모델 · 파생 구성은 상세 페이지에서 확인</p><div class="catalog-grid">{''.join(card(m) for m in MODELS)}</div><div class="catalog-empty" hidden><p>검색한 모델을 찾지 못했어요.</p><button type="button" id="reset-catalog">전체 모델 보기</button></div><p class="source-note">2026.09.22 BMW Korea 공개 라인업 기준. 사진은 대표 구성으로, 국내 판매·시승 가능 여부와 정확한 사양은 상담 시 확인합니다. {external('https://www.bmw.co.kr/ko/all-models.html','공식 라인업 확인')}</p></section><section class="wrap catalog-finance-link"><div><p class="kicker">구매 혜택</p><h2>할부·리스<br>납입 지원 안내</h2><p>지원 대상 모델과 적용 조건을 확인하세요.</p></div><a href="/finance/" class="button primary">구매 혜택 보기 ↗</a></section>'''
+    body = f'''<section class="catalog-intro wrap"><p class="kicker">백경재 대리의 모델 안내</p><h1>BMW 전체 모델</h1><p class="lead">1시리즈부터 액티브 투어러, 투어링, BMW M까지.<br>모델을 누르면 사진과 트림별 가격을 볼 수 있습니다.</p></section><section class="wrap catalog-list" aria-labelledby="catalog-heading"><div class="catalog-toolbar"><h2 id="catalog-heading">BMW 모델 목록</h2><label class="model-search"><span class="sr-only">모델 검색</span><input type="search" id="model-search" placeholder="모델명 검색 · 예: 액티브 투어러" autocomplete="off"></label></div><div class="catalog-filters" aria-label="차체별 필터">{filters}</div><p class="result-count" id="result-count" role="status">{len(MODELS)}개 모델 · 파생 구성은 상세 페이지에서 확인</p><div class="catalog-grid">{''.join(card(m) for m in MODELS)}</div><div class="catalog-empty" hidden><p>검색한 모델을 찾지 못했어요.</p><button type="button" id="reset-catalog">전체 모델 보기</button></div><p class="source-note">{CHECKED} BMW 코리아 공식 라인업과 {PRICES["period"]} 가격표 기준. 사진은 대표 구성으로, 국내 판매·시승 가능 여부와 정확한 사양은 상담 시 확인합니다. {external('https://www.bmw.co.kr/ko/all-models.html','공식 라인업 확인')}</p></section>{upcoming_section()}<section class="wrap catalog-finance-link"><div><p class="kicker">구매 혜택</p><h2>{PERIOD}<br>할부·리스 혜택</h2><p>모델별 지원금과 적용 조건을 확인하세요.</p></div><a href="/finance/" class="button primary">구매 혜택 보기 ↗</a></section>'''
     schema = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'BMW 모델별 안내', 'url': ORIGIN + '/models/all/', 'mainEntity': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': ORIGIN + '/models/' + m['slug'] + '/', 'name': m['name']} for i, m in enumerate(MODELS)]}}
-    write_page('/models/all/', document('BMW 전체 모델·파생모델 안내 | 한남 전시장 백경재', 'BMW 1시리즈, 2시리즈 액티브 투어러, 세단·SUV·전기차·투어링·M 모델의 사진과 선택 포인트를 비교하세요.', '/models/all/', body, schema))
+    write_page('/models/all/', document('BMW 전체 모델·파생모델 안내 | 한남 전시장 백경재', '신형 X5와 7시리즈, iX3를 포함한 BMW 전체 모델의 사진과 2026년 12월 공식 가격을 비교하세요.', '/models/all/', body, schema))
 
 
 CHECKS = {
@@ -101,8 +106,7 @@ def model_page(m):
     for item in m.get('additionalVariants', []):
         variant_rows += f'<li><div><strong>{e(item["name"])}</strong><span>{e(item["fuel"])} · {e(item["note"])}</span><p class="source-note">{e(item["sourcePeriod"])} · 확인 {e(item["checkedAt"])}</p></div>{external(item["source"], "공식 정보")}</li>'
     if slug == '5-series':
-        offer_520 = next(o for o in FINANCE['benefits'] if o['modelSlug'] == '5-series')
-        variant_rows += '<li><div><strong>BMW 520i</strong><span>가솔린 · 공식 금융 예시에서 확인된 트림</span></div>' + external(offer_520['source'], '공식 정보') + '</li>'
+        variant_rows += '<li><div><strong>BMW 520i</strong><span>가솔린 · 12월 공식 가격표 등재 트림</span></div>' + external(PRICES['source'], '공식 정보') + '</li>'
     checks = ''.join(f'<article><span>0{i + 1}</span><h3>{title}</h3><p>{text}</p></article>' for i, (title, text) in enumerate(CHECKS[m['category']]))
     related = [x for x in MODELS if x['category'] == m['category'] and x['slug'] != slug][:3]
     # Editorial comparisons for the otherwise single-member Touring category.
@@ -115,9 +119,18 @@ def model_page(m):
         specs = '<div class="verified-specs"><div><strong>5<span>도어</span></strong><p>뒷문이 있는 해치백</p></div><div><strong>204<span>마력</span></strong><p>120 최고 출력</p></div><div><strong>12.0<span>km/L</span></strong><p>120 복합연비 · 3등급</p></div></div><p class="source-note">BMW 120 공식 제원 기준. 복합 CO₂ 배출량 140g/km. 연비와 성능은 운전·적재·도로 조건 등에 따라 달라집니다.</p>'
     if slug == '2-active-tourer':
         specs = '<div class="verified-specs"><div><strong>470–1,455<span>L</span></strong><p>트렁크 용량 · 공식 안내</p></div><div><strong>204<span>마력</span></strong><p>220i 최고 출력</p></div><div><strong>11.9<span>km/L</span></strong><p>220i 복합연비 · 3등급</p></div></div><p class="source-note">220i 공식 제원 기준. 복합 CO₂ 배출량 140g/km. 연비와 성능은 운전·적재·도로 조건 등에 따라 달라집니다.</p>'
-    benefit = next((o for o in FINANCE['benefits'] if o['modelSlug'] == slug), None)
-    finance = '<p class="kicker">구매 혜택</p><h2>이 모델의 납입 지원</h2><p>구매 방식에 따라 받을 수 있는 지원이 달라집니다.</p><a class="button outline-button" href="/finance/#benefit-'+slug+'">이 모델의 구매 혜택 보기 →</a>' if benefit else '<p class="kicker">구매 상담</p><h2>할부·리스 조건이 궁금하신가요?</h2><p>관심 트림과 구매 시기를 보내주시면 견적과 적용 조건을 확인해 드리겠습니다.</p>'
-    body = f'''<div class="wrap breadcrumb"><a href="/">홈</a><span>/</span><a href="/models/">모델 보기</a><span>/</span>{e(name)}</div><section class="model-detail wrap" data-model-detail><div class="model-detail-top"><div><p class="kicker">백경재 대리의 모델 안내 · {m['category']}</p><h1>{heading}</h1><p class="detail-tagline">{e(m['tagline'])}</p></div><a href="/models/" class="text-link">다른 모델 보기 ↗</a></div><div class="model-stage"><span class="stage-word" aria-hidden="true">{e(name.replace('BMW ', '').split(' ')[0])}</span><img id="detail-image" src="{v['image']}" width="1128" height="921" alt="{e(v['name'])} 전면 사선" fetchpriority="high"><div class="angle-switch" aria-label="사진 방향"><button type="button" data-angle="front" aria-pressed="true">전면 사선</button><button type="button" data-angle="side" aria-pressed="false">측면</button></div></div><div class="model-selector-row"><label>사진으로 살펴볼 구성<select id="variant-select">{options}</select></label><p><span id="variant-fuel">{v['fuel']}</span><br><span class="muted">{m['availability']}</span></p></div><p class="source-note">사진은 구성별 대표 이미지입니다. 색상·옵션은 실제 판매 차량과 다를 수 있습니다.</p>{comment_block(m)}{specs}<div class="model-story"><p class="kicker">이 모델은요</p><h2>{e(m['tagline'])}</h2><p>{e(m['description'])}</p></div>{compact_comparison(slug)}{color_section(m)}{edition_cards(slug)}<div class="variant-list"><h2>트림별 구성</h2><p>BMW 공식 모델 안내와 가격표 기준입니다. 현재 판매 여부와 적용 옵션은 문의 후 확인합니다.</p><ul>{variant_rows}</ul></div><section class="check-section"><h2>시승할 때 확인할 점</h2><div class="check-grid">{checks}</div></section><section class="model-finance">{finance}</section>{model_faq(m)}{consultation(m)}<p class="source-note">공식 정보 확인: 2026.09.22 · {external(v['source'], 'BMW Korea 모델 안내')}</p><section class="related-models"><h2>비교할 다른 모델</h2><div class="catalog-grid related-grid">{''.join(card(x) for x in related)}</div></section></section><script type="application/json" id="model-data">{safe_json({'variants': [{k: v for k, v in variant.items() if not k.endswith('Source')} for variant in m['variants']]})}</script>'''
+    SPECS = {
+        'x5': ([('400', '마력', '40 xDrive 최고 출력'), ('655–1,850', 'L', '트렁크 용량'), ('10.3', 'km/L', '40 xDrive 복합연비 · 4등급')], '신형 X5 40 xDrive 공식 제원 기준. 복합 CO₂ 배출량 162g/km. 연비와 성능은 운전·적재·도로 조건 등에 따라 달라집니다.'),
+        '7-series': ([('400', '마력', '740 xDrive 최고 출력'), ('5,395', 'mm', '차체 길이'), ('11.0', 'km/L', '740 xDrive 복합연비 · 4등급')], '740 xDrive 공식 제원 기준. 복합 CO₂ 배출량 152g/km. 연비와 성능은 운전·적재·도로 조건 등에 따라 달라집니다.'),
+        'i7': ([('508', 'km', 'i7 60 xDrive 1회 충전 주행거리'), ('4.0', 'km/kWh', '복합전비 · 4등급'), ('4.8', '초', '시속 100km 가속')], 'i7 60 xDrive 공식 제원 기준. 주행거리와 전비는 온도·운전·적재 조건 등에 따라 달라집니다.'),
+        'ix3': ([('588–611', 'km', '1회 충전 주행거리'), ('4.8–4.9', 'km/kWh', '복합전비 · 3등급'), ('469', '마력', '최고 출력')], 'iX3 50 xDrive 국내 인증 제원 기준. 트림과 선택 사양에 따라 다르며, 주행거리는 온도·운전·적재 조건 등에 따라 달라집니다.'),
+    }
+    if slug in SPECS:
+        cells, note = SPECS[slug]
+        specs = '<div class="verified-specs">' + ''.join(f'<div><strong>{a}<span>{b}</span></strong><p>{c}</p></div>' for a, b, c in cells) + f'</div><p class="source-note">{note}</p>'
+    benefit = next((o for o in FINANCE['benefits'] if slug in o['slugs']), None)
+    finance = '<p class="kicker">구매 혜택</p><h2>'+PERIOD+' 혜택</h2><p>'+('공식 혜택 안내는 이전 세대 X5 기준입니다. 신형 X5의 조건은 상담 시 확인해 드리겠습니다.' if slug == 'x5' else '구매 방식에 따라 받을 수 있는 지원이 달라집니다.')+'</p><a class="button outline-button" href="/finance/#benefit-'+benefit.get('id', benefit['modelSlug'])+'">이 모델의 구매 혜택 보기 →</a>' if benefit else '<p class="kicker">구매 상담</p><h2>할부·리스 조건이 궁금하신가요?</h2><p>관심 트림과 구매 시기를 보내주시면 견적과 적용 조건을 확인해 드리겠습니다.</p>'
+    body = f'''<div class="wrap breadcrumb"><a href="/">홈</a><span>/</span><a href="/models/">모델 보기</a><span>/</span>{e(name)}</div><section class="model-detail wrap" data-model-detail><div class="model-detail-top"><div><p class="kicker">백경재 대리의 모델 안내 · {m['category']}</p><h1>{heading}</h1><p class="detail-tagline">{e(m['tagline'])}</p></div><a href="/models/" class="text-link">다른 모델 보기 ↗</a></div><div class="model-stage"><span class="stage-word" aria-hidden="true">{e(name.replace('BMW ', '').split(' ')[0])}</span><img id="detail-image" src="{v['image']}" width="1128" height="921" alt="{e(v['name'])} 전면 사선" fetchpriority="high"><div class="angle-switch" aria-label="사진 방향"><button type="button" data-angle="front" aria-pressed="true">전면 사선</button><button type="button" data-angle="side" aria-pressed="false">측면</button></div></div><div class="model-selector-row"><label>사진으로 살펴볼 구성<select id="variant-select">{options}</select></label><p><span id="variant-fuel">{v['fuel']}</span><br><span class="muted">{m['availability']}</span></p></div><p class="source-note">사진은 구성별 대표 이미지입니다. 색상·옵션은 실제 판매 차량과 다를 수 있습니다.</p>{comment_block(m)}{specs}<div class="model-story"><p class="kicker">이 모델은요</p><h2>{e(m['tagline'])}</h2><p>{e(m['description'])}</p></div>{price_section(slug)}{model_video(slug)}{compact_comparison(slug)}{color_section(m)}{edition_cards(slug)}<div class="variant-list"><h2>트림별 구성</h2><p>BMW 공식 모델 안내와 가격표 기준입니다. 현재 판매 여부와 적용 옵션은 문의 후 확인합니다.</p><ul>{variant_rows}</ul></div><section class="check-section"><h2>시승할 때 확인할 점</h2><div class="check-grid">{checks}</div></section><section class="model-finance">{finance}</section>{model_faq(m)}{consultation(m)}<p class="source-note">공식 정보 확인: {CHECKED} · {external(v['source'], 'BMW Korea 모델 안내')}</p><section class="related-models"><h2>비교할 다른 모델</h2><div class="catalog-grid related-grid">{''.join(card(x) for x in related)}</div></section></section><script type="application/json" id="model-data">{safe_json({'variants': [{k: v for k, v in variant.items() if not k.endswith('Source')} for variant in m['variants']]})}</script>'''
     if slug in {'3-series', 'i3'}:
         body = body.replace('<div class="model-stage">', model_preview_link() + '<div class="model-stage">', 1)
     path = f'/models/{slug}/'
@@ -126,7 +139,7 @@ def model_page(m):
 
 
 def finance_page():
-    write_page('/finance/', document('BMW 구매 혜택·납입 지원 안내 | 백경재 대리', f'{PERIOD} BMW 5시리즈·i5의 납입 지원 혜택을 백경재 대리가 쉽게 정리했습니다. 적용 조건과 공식 원문을 확인하세요.', '/finance/', finance_body(FINANCE, MODELS)))
+    write_page('/finance/', document(f'BMW {int(MONTH)}월 구매 혜택·할부 리스 조건 | 백경재 대리', f'{PERIOD} BMW 구매 혜택. 신형 7시리즈, 5시리즈, X3, X6·X7, 전기차의 리스·할부 지원금과 적용 조건을 모델별로 정리했습니다.', '/finance/', finance_body(FINANCE, MODELS)))
 
 
 def homepage():
@@ -149,12 +162,14 @@ def homepage():
     for item in soup.select('#faq [data-advisor-faq]'):
         item.decompose()
     target = soup.select_one('#faq .faq-list')
-    for key in ['model-year', 'availability', 'colors']:
+    for key in ['x5-generation', 'wait-3', 'model-year', 'availability', 'colors']:
         item = FAQ[key]
         row = BeautifulSoup(f'<details data-advisor-faq="{key}"><summary>{e(item["question"])}<span class="faq-toggle" aria-hidden="true"></span></summary><div class="faq-answer">{e(item["answer"])}</div></details>', 'html.parser')
         target.append(row)
     more = soup.select_one('#faq .guide-more-link')
-    if not more:
+    if more:
+        target.append(more.extract())
+    else:
         target.append(BeautifulSoup(f'<p class="guide-more-link"><a href="{GUIDE_PATH}#guide-questions">좌석·에디션·구매 방식도 더 알아보기 →</a></p>', 'html.parser'))
     profile = soup.select_one('.advisor-copy blockquote')
     if profile:
@@ -176,13 +191,13 @@ def privacy_header():
 
 if __name__ == '__main__':
     catalog()
-    write_page('/models/', document('BMW 세단·SUV·해치백 모델 안내 | 백경재 대리', 'BMW 세단·SUV·해치백 모델별 사진과 트림 안내. 구매 전 확인할 점과 백경재 대리의 영상 코멘트를 정리했습니다.', '/models/', lineup_hub(MODELS)))
+    write_page('/models/', document('BMW 세단·SUV·해치백 모델 안내 | 백경재 대리', 'BMW 세단·SUV·해치백 모델별 사진과 12월 공식 가격 안내. 신형 X5, 7시리즈, iX3도 확인하세요.', '/models/', lineup_hub(MODELS)))
     category_pages(MODELS, card, write_page, document)
     for model in MODELS:
         model_page(model)
     finance_page()
-    write_page(PREVIEW_PATH, document('신형 BMW 3시리즈·i3 사진 미리보기 | 백경재 대리', '글로벌 공개된 신형 BMW 3시리즈와 i3의 외관·실내 사진 10장. 국내 출시 일정·가격·사양은 별도 확인이 필요한 신차 미리보기입니다.', PREVIEW_PATH, preview_body(), {'@context':'https://schema.org','@type':'Article','headline':'신형 BMW 3시리즈와 i3 사진 미리보기','datePublished':'2026-09-30','dateModified':'2026-09-30','inLanguage':'ko-KR','author':{'@type':'Person','name':'백경재','url':ORIGIN+'/#advisor'},'image':ORIGIN+ASSETS+'duo-1600.webp','mainEntityOfPage':ORIGIN+PREVIEW_PATH,'citation':PRESS_SOURCE}, ASSETS+'duo-1600.webp'))
-    write_page(GUIDE_PATH, document('BMW 구매 가이드 · 연식·색상·좌석 선택 | 백경재 대리', '백경재 대리가 영상에서 이야기한 모델 선택 기준과 색상 취향. 연식 변경, 재고 확인, X7 6·7인승, 한정 에디션을 구매 전에 살펴보세요.', GUIDE_PATH, buying_guide(MODELS), {'@context':'https://schema.org','@type':'Article','headline':'BMW 구매 전 확인할 것들','inLanguage':'ko-KR','url':ORIGIN+GUIDE_PATH,'dateModified':'2026-09-30','author':{'@type':'Person','name':'백경재','url':ORIGIN+'/#advisor'},'mainEntityOfPage':ORIGIN+GUIDE_PATH}))
+    write_page(PREVIEW_PATH, document('신형 BMW 3시리즈·i3 사진 미리보기 | 백경재 대리', '글로벌 공개된 신형 BMW 3시리즈와 i3의 외관·실내 사진 10장. 국내 출시 일정·가격·사양은 별도 확인이 필요한 신차 미리보기입니다.', PREVIEW_PATH, preview_body(), {'@context':'https://schema.org','@type':'Article','headline':'신형 BMW 3시리즈와 i3 사진 미리보기','datePublished':'2026-09-30','dateModified':'2026-12-26','inLanguage':'ko-KR','author':{'@type':'Person','name':'백경재','url':ORIGIN+'/#advisor'},'image':ORIGIN+ASSETS+'duo-1600.webp','mainEntityOfPage':ORIGIN+PREVIEW_PATH,'citation':PRESS_SOURCE}, ASSETS+'duo-1600.webp'))
+    write_page(GUIDE_PATH, document('BMW 구매 가이드 · 연식·색상·좌석 선택 | 백경재 대리', '백경재 대리가 영상에서 이야기한 모델 선택 기준과 색상 취향. 연식 변경, 재고 확인, X7 6·7인승, 한정 에디션을 구매 전에 살펴보세요.', GUIDE_PATH, buying_guide(MODELS), {'@context':'https://schema.org','@type':'Article','headline':'BMW 구매 전 확인할 것들','inLanguage':'ko-KR','url':ORIGIN+GUIDE_PATH,'dateModified':'2026-12-26','author':{'@type':'Person','name':'백경재','url':ORIGIN+'/#advisor'},'mainEntityOfPage':ORIGIN+GUIDE_PATH}))
     homepage()
     privacy_header()
     print(f'Generated {len(MODELS)} model pages, catalogue, finance and homepage sections.')

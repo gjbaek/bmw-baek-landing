@@ -1,0 +1,789 @@
+{
+ "period": "2026년 12월",
+ "source": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+ "checkedAt": "2026-12-26",
+ "models": {
+  "1-series": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "120",
+      "price": 4950
+     },
+     {
+      "trim": "120 M 스포츠",
+      "price": 5390
+     },
+     {
+      "trim": "M135 xDrive",
+      "price": 6320
+     }
+    ]
+   }
+  ],
+  "2-coupe": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "M240i xDrive 쿠페 프로",
+      "price": 7690
+     }
+    ]
+   }
+  ],
+  "2-active-tourer": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "220i 럭셔리",
+      "price": 5190
+     },
+     {
+      "trim": "220i M 스포츠 디자인",
+      "price": 5360
+     }
+    ]
+   }
+  ],
+  "2-gran-coupe": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "220 M 스포츠 디자인",
+      "price": 5110
+     },
+     {
+      "trim": "220 M 스포츠",
+      "price": 5480
+     },
+     {
+      "trim": "228 xDrive M 스포츠",
+      "price": 5830
+     },
+     {
+      "trim": "M235 xDrive 프로",
+      "price": 6550
+     }
+    ]
+   }
+  ],
+  "3-series": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "320i",
+      "price": 6080
+     },
+     {
+      "trim": "320i M 스포츠",
+      "price": 6400
+     },
+     {
+      "trim": "M340i 프로",
+      "price": 8630
+     },
+     {
+      "trim": "320d",
+      "price": 6350
+     },
+     {
+      "trim": "320d M 스포츠",
+      "price": 6650
+     },
+     {
+      "trim": "320d xDrive",
+      "price": 6630
+     },
+     {
+      "trim": "320d xDrive M 스포츠",
+      "price": 6930
+     }
+    ]
+   }
+  ],
+  "3-touring": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "320i 투어링",
+      "price": 6320
+     },
+     {
+      "trim": "320i 투어링 M 스포츠",
+      "price": 6600
+     },
+     {
+      "trim": "M340i xDrive 투어링 프로",
+      "price": 9340
+     },
+     {
+      "trim": "320d 투어링",
+      "price": 6600
+     },
+     {
+      "trim": "320d 투어링 M 스포츠",
+      "price": 6980
+     }
+    ]
+   }
+  ],
+  "4-coupe": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "420i 쿠페 M 스포츠 프로",
+      "price": 7500
+     },
+     {
+      "trim": "M440i xDrive 쿠페 프로",
+      "price": 9560
+     }
+    ]
+   }
+  ],
+  "4-convertible": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "420i 컨버터블 M 스포츠",
+      "price": 7790
+     },
+     {
+      "trim": "420i 컨버터블 M 스포츠 프로",
+      "price": 8140
+     }
+    ]
+   }
+  ],
+  "4-gran-coupe": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "420i 그란 쿠페 M 스포츠 프로",
+      "price": 6990
+     }
+    ]
+   }
+  ],
+  "5-series": [
+   {
+    "title": "가솔린·디젤",
+    "rows": [
+     {
+      "trim": "520i",
+      "price": 7200
+     },
+     {
+      "trim": "520i M 스포츠",
+      "price": 7610
+     },
+     {
+      "trim": "530i xDrive",
+      "price": 8650
+     },
+     {
+      "trim": "530i xDrive M 스포츠",
+      "price": 9120
+     },
+     {
+      "trim": "523d",
+      "price": 7910
+     },
+     {
+      "trim": "523d M 스포츠",
+      "price": 8330
+     },
+     {
+      "trim": "523d xDrive",
+      "price": 8220
+     },
+     {
+      "trim": "523d xDrive M 스포츠",
+      "price": 8630
+     }
+    ]
+   },
+   {
+    "title": "플러그인 하이브리드",
+    "rows": [
+     {
+      "trim": "530e",
+      "price": 9150
+     },
+     {
+      "trim": "530e M 스포츠",
+      "price": 9480
+     },
+     {
+      "trim": "530e xDrive M 스포츠",
+      "price": 9800
+     },
+     {
+      "trim": "530e xDrive M 스포츠 프로",
+      "price": 10120
+     },
+     {
+      "trim": "550e xDrive M 스포츠 프로",
+      "price": 11670
+     }
+    ]
+   }
+  ],
+  "7-series": [
+   {
+    "title": "신형 · 2026년 11월 출시",
+    "rows": [
+     {
+      "trim": "740 xDrive 퓨어 엑설런스",
+      "price": 16190
+     },
+     {
+      "trim": "740 xDrive M 스포츠",
+      "price": 16490
+     },
+     {
+      "trim": "740 xDrive M 스포츠 이그제큐티브",
+      "price": 17920
+     }
+    ]
+   },
+   {
+    "title": "이전 모델",
+    "rows": [
+     {
+      "trim": "740i xDrive M 스포츠",
+      "price": 17740
+     }
+    ],
+    "promo": true
+   }
+  ],
+  "8-gran-coupe": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "M850i xDrive 그란 쿠페 M 퍼포먼스",
+      "price": 15110
+     }
+    ]
+   }
+  ],
+  "i5": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "i5 eDrive40",
+      "price": 8490
+     },
+     {
+      "trim": "i5 eDrive40 M 스포츠",
+      "price": 9700
+     },
+     {
+      "trim": "i5 xDrive40 M 스포츠",
+      "price": 10600
+     },
+     {
+      "trim": "i5 xDrive40 M 스포츠 프로",
+      "price": 10810
+     },
+     {
+      "trim": "i5 M60 xDrive 프로",
+      "price": 14090
+     }
+    ]
+   }
+  ],
+  "i7": [
+   {
+    "title": "신형 · 2026년 11월 출시",
+    "rows": [
+     {
+      "trim": "i7 50 xDrive 퓨어 엑설런스",
+      "price": 16990
+     },
+     {
+      "trim": "i7 50 xDrive M 스포츠",
+      "price": 17290
+     },
+     {
+      "trim": "i7 60 xDrive 퓨어 엑설런스",
+      "price": 21490
+     },
+     {
+      "trim": "i7 60 xDrive M 스포츠",
+      "price": 21790
+     },
+     {
+      "trim": "i7 M70 xDrive M 퍼포먼스",
+      "price": 23500
+     }
+    ]
+   },
+   {
+    "title": "이전 모델",
+    "rows": [
+     {
+      "trim": "i7 eDrive50 M 스포츠",
+      "price": 18250
+     }
+    ],
+    "promo": true
+   }
+  ],
+  "i4": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "i4 eDrive40 M 스포츠",
+      "price": 7910
+     },
+     {
+      "trim": "i4 eDrive40 M 스포츠 프로",
+      "price": 8540
+     },
+     {
+      "trim": "i4 M60 xDrive 프로",
+      "price": 9190
+     }
+    ]
+   }
+  ],
+  "ix": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "iX xDrive45 M 스포츠",
+      "price": 12680
+     },
+     {
+      "trim": "iX xDrive60 M 스포츠 프로",
+      "price": 15670
+     },
+     {
+      "trim": "iX M70 xDrive",
+      "price": 18090
+     }
+    ]
+   }
+  ],
+  "ix1": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "iX1 eDrive20 xLine",
+      "price": 6480
+     },
+     {
+      "trim": "iX1 eDrive20 M 스포츠",
+      "price": 6690
+     }
+    ]
+   }
+  ],
+  "ix2": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "iX2 eDrive20 M 스포츠 프로",
+      "price": 6770
+     }
+    ]
+   }
+  ],
+  "ix3": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "iX3 50 xDrive M 스포츠",
+      "price": 8760
+     },
+     {
+      "trim": "iX3 50 xDrive M 스포츠 W",
+      "price": 8780
+     },
+     {
+      "trim": "iX3 50 xDrive M 스포츠 프로",
+      "price": 9280
+     }
+    ]
+   }
+  ],
+  "x1": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "X1 xDrive20i xLine",
+      "price": 6440
+     },
+     {
+      "trim": "X1 xDrive20i M 스포츠",
+      "price": 6930
+     },
+     {
+      "trim": "X1 M35i xDrive 프로",
+      "price": 7610
+     },
+     {
+      "trim": "X1 sDrive18d xLine",
+      "price": 6040
+     },
+     {
+      "trim": "X1 sDrive18d M 스포츠",
+      "price": 6520
+     }
+    ]
+   }
+  ],
+  "x2": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "X2 xDrive20i M 스포츠",
+      "price": 7070
+     },
+     {
+      "trim": "X2 M35i xDrive 프로",
+      "price": 7850
+     }
+    ]
+   }
+  ],
+  "x3": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "X3 20 xDrive",
+      "price": 7040
+     },
+     {
+      "trim": "X3 20 xDrive M 스포츠",
+      "price": 7670
+     },
+     {
+      "trim": "X3 30 xDrive M 스포츠 프로",
+      "price": 8630
+     },
+     {
+      "trim": "X3 M50 xDrive 프로",
+      "price": 10150
+     },
+     {
+      "trim": "X3 20d xDrive",
+      "price": 7420
+     },
+     {
+      "trim": "X3 20d xDrive M 스포츠",
+      "price": 8050
+     }
+    ]
+   }
+  ],
+  "x4": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "X4 xDrive20i M 스포츠 프로",
+      "price": 8040
+     },
+     {
+      "trim": "X4 xDrive20d M 스포츠",
+      "price": 8340
+     }
+    ]
+   }
+  ],
+  "x5": [
+   {
+    "title": "신형 X5 · 2026년 12월 출시",
+    "rows": [
+     {
+      "trim": "X5 40d xDrive",
+      "price": 12070
+     },
+     {
+      "trim": "X5 40d xDrive M 스포츠",
+      "price": 12740
+     },
+     {
+      "trim": "X5 40d xDrive M 스포츠 퍼스트 에디션 (한정)",
+      "price": 12930
+     },
+     {
+      "trim": "X5 40 xDrive",
+      "price": 12610
+     },
+     {
+      "trim": "X5 40 xDrive M 스포츠",
+      "price": 13280
+     },
+     {
+      "trim": "X5 40 xDrive M 스포츠 퍼스트 에디션 (한정)",
+      "price": 13470
+     }
+    ],
+    "launch": true
+   },
+   {
+    "title": "이전 세대 X5",
+    "rows": [
+     {
+      "trim": "X5 xDrive30d xLine (7인승)",
+      "price": 11920
+     },
+     {
+      "trim": "X5 xDrive30d M 스포츠",
+      "price": 12430
+     },
+     {
+      "trim": "X5 xDrive30d M 스포츠 (7인승)",
+      "price": 12680
+     },
+     {
+      "trim": "X5 xDrive40d M 스포츠 프로",
+      "price": 13440
+     },
+     {
+      "trim": "X5 xDrive40i xLine (7인승)",
+      "price": 12520
+     },
+     {
+      "trim": "X5 xDrive40i M 스포츠",
+      "price": 13190
+     },
+     {
+      "trim": "X5 xDrive40i M 스포츠 (7인승)",
+      "price": 13490
+     },
+     {
+      "trim": "X5 M60i xDrive 프로",
+      "price": 16040
+     },
+     {
+      "trim": "X5 xDrive50e xLine",
+      "price": 13250
+     },
+     {
+      "trim": "X5 xDrive50e M 스포츠 프로",
+      "price": 13920
+     }
+    ]
+   }
+  ],
+  "x6": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "X6 xDrive30d M 스포츠",
+      "price": 12930
+     },
+     {
+      "trim": "X6 xDrive40d M 스포츠 프로",
+      "price": 14140
+     },
+     {
+      "trim": "X6 xDrive40i M 스포츠",
+      "price": 13530
+     },
+     {
+      "trim": "X6 xDrive40i M 스포츠 프로",
+      "price": 13790
+     },
+     {
+      "trim": "X6 M60i xDrive 프로",
+      "price": 16620
+     }
+    ]
+   }
+  ],
+  "x7": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "X7 xDrive40i 디자인 퓨어 엑설런스 (7인승)",
+      "price": 15470
+     },
+     {
+      "trim": "X7 xDrive40i 디자인 퓨어 엑설런스 (6인승)",
+      "price": 15670
+     },
+     {
+      "trim": "X7 xDrive40i M 스포츠 (7인승)",
+      "price": 15780
+     },
+     {
+      "trim": "X7 xDrive40i M 스포츠 (6인승)",
+      "price": 15980
+     },
+     {
+      "trim": "X7 M60i xDrive M 스포츠 프로",
+      "price": 18800
+     },
+     {
+      "trim": "X7 xDrive40d 디자인 퓨어 엑설런스 (7인승)",
+      "price": 15570
+     },
+     {
+      "trim": "X7 xDrive40d 디자인 퓨어 엑설런스 (6인승)",
+      "price": 15770
+     },
+     {
+      "trim": "X7 xDrive40d M 스포츠 (7인승)",
+      "price": 15880
+     },
+     {
+      "trim": "X7 xDrive40d M 스포츠 (6인승)",
+      "price": 16080
+     }
+    ]
+   }
+  ],
+  "xm": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "XM 레이블",
+      "price": 23140
+     }
+    ]
+   }
+  ],
+  "z4": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "Z4 sDrive20i M 스포츠",
+      "price": 7810
+     },
+     {
+      "trim": "Z4 M40i",
+      "price": 10090
+     }
+    ]
+   }
+  ],
+  "m2": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "M2 쿠페",
+      "price": 9440
+     }
+    ]
+   }
+  ],
+  "m3": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "M3 컴페티션 M xDrive",
+      "price": 13800
+     }
+    ]
+   }
+  ],
+  "m3-touring": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "M3 컴페티션 M xDrive 투어링",
+      "price": 13860
+     }
+    ]
+   }
+  ],
+  "m4": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "M4 컴페티션 M xDrive",
+      "price": 14050
+     }
+    ]
+   }
+  ],
+  "m4-convertible": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "M4 컴페티션 M xDrive 컨버터블",
+      "price": 14570
+     }
+    ]
+   }
+  ],
+  "m5": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "M5",
+      "price": 17120
+     }
+    ]
+   }
+  ],
+  "m5-touring": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "M5 투어링",
+      "price": 17410
+     }
+    ]
+   }
+  ],
+  "x5-m": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "X5 M 컴페티션",
+      "price": 19310
+     }
+    ]
+   }
+  ],
+  "x6-m": [
+   {
+    "title": "",
+    "rows": [
+     {
+      "trim": "X6 M 컴페티션",
+      "price": 20140
+     }
+    ]
+   }
+  ]
+ }
+}

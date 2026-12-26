@@ -74,14 +74,16 @@ cards = finance_page.select('.benefit-card')
 check(len(cards) == len(finance['benefits']), 'Missing benefits')
 check(not finance_page.select('input,select,.finance-panel'), 'The benefits page must not contain quote/calculator controls')
 for benefit in finance['benefits']:
-    check(benefit['modelSlug'] in slugs, f'Unknown benefit model {benefit["modelSlug"]}')
-    card = finance_page.select_one('#benefit-' + benefit['modelSlug'])
+    check(set(benefit['slugs']) <= slugs, f'Unknown benefit model {benefit["modelSlug"]}')
+    card = finance_page.select_one('#benefit-' + benefit.get('id', benefit['modelSlug']))
     text = card.get_text(' ', strip=True) if card else ''
     check(benefit['source'] in str(card), 'Missing official benefit source')
     for item in benefit['items']:
         for token in [item['label'], f"{item['monthlyMax']}만 원", f"{item['months']}개월", f"{item['totalMax']:,}만 원"]:
             check(token in text, f'Missing benefit condition {token}')
         check(item['monthlyMax'] * item['months'] == item['totalMax'], 'Benefit support arithmetic mismatch')
+    for point in benefit['points']:
+        check(point in text, f'Missing benefit point {point}')
     if benefit['modelSlug'] == 'i5':
         check('이미 반영' in text, 'i5 support must not be subtracted twice')
 shared_header = str(pages[DIST / 'index.html'].select_one('header'))
@@ -94,6 +96,11 @@ for route in ['index.html', 'models/index.html']:
 for model in models:
     soup = pages[DIST / 'models' / model['slug'] / 'index.html']
     check(model['advisorComment'] in soup.get_text(), f'{model["slug"]}: missing advisor comment')
+prices = json.loads((ROOT / 'data/prices.json').read_text())['models']
+check(set(prices) <= slugs, 'Unknown price model')
+for slug, groups in prices.items():
+    page = pages[DIST / 'models' / slug / 'index.html']
+    check(len(page.select('.price-list tbody tr')) == sum(len(g['rows']) for g in groups), f'{slug}: price rows missing')
 check('MPV' in pages[DIST / 'models/hatchback/index.html'].get_text(), 'Active Tourer must be distinguished from hatchbacks')
 
 font_bytes = sum(p.stat().st_size for p in (DIST / 'assets/fonts').glob('*.woff2'))

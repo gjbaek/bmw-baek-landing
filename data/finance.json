@@ -1,47 +1,288 @@
 {
-  "checkedAt": "2026-09-22",
-  "validFrom": "2026-09-01",
-  "validThrough": "2026-09-30",
+  "checkedAt": "2026-12-26",
+  "validFrom": "2026-12-01",
+  "validThrough": "2026-12-31",
   "benefits": [
     {
+      "modelSlug": "7-series",
+      "slugs": [
+        "7-series"
+      ],
+      "name": "신형 7시리즈",
+      "source": "https://www.bmw.co.kr/ko/finance/special-offer/financial-promotion/special-offer-bmw-7.html",
+      "items": [
+        {
+          "label": "스마트 리스·렌트",
+          "monthlyMax": 100,
+          "months": 4,
+          "totalMax": 400
+        }
+      ],
+      "points": [
+        "중고차 가치 최대 56% 보장 (스마트 리스 기준)",
+        "일반 할부 이자율 4.97% · 740 xDrive M 스포츠, 선납 54%, 36개월",
+        "스마트 할부·리스 이용 시 풀케어 프로그램 제공"
+      ],
+      "note": "공식 월 납입금 예시에는 리스 지원금이 이미 반영되어 있습니다."
+    },
+    {
+      "modelSlug": "i7",
+      "slugs": [
+        "i7"
+      ],
+      "name": "신형 i7",
+      "source": "https://www.bmw.co.kr/ko/finance/special-offer/financial-promotion/special-offer-bmw-7.html",
+      "items": [
+        {
+          "label": "스마트 리스·렌트",
+          "monthlyMax": 100,
+          "months": 4,
+          "totalMax": 400
+        }
+      ],
+      "points": [
+        "일반 할부 이자율 5.43% · i7 50 xDrive M 스포츠, 선납 50%, 36개월",
+        "1년 무제한 충전 또는 홈 충전기 설치 중 선택"
+      ],
+      "note": "공식 월 납입금 예시에는 리스 지원금이 이미 반영되어 있습니다."
+    },
+    {
+      "id": "7-series-old",
+      "modelSlug": "7-series",
+      "slugs": [
+        "7-series",
+        "i7"
+      ],
+      "name": "이전 7시리즈·i7",
+      "source": "https://www.bmwfs.co.kr/kr/promotion/detail?idx=1789",
+      "items": [
+        {
+          "label": "운용리스·렌트",
+          "monthlyMax": 100,
+          "months": 8,
+          "totalMax": 800
+        }
+      ],
+      "points": [
+        "일반 할부 이자율 3.38% · 740i xDrive M 스포츠, 선납 40%, 36개월",
+        "일반 할부 이자율 3.53% · i7 eDrive50 M 스포츠, 선납 40%, 36개월"
+      ],
+      "note": "11월에 바뀌기 전 모델입니다. 남은 차량이 있는지 먼저 확인하세요.",
+      "photoImage": "/assets/models/31eh.webp"
+    },
+    {
+      "id": "3-series",
+      "modelSlug": "3-series",
+      "slugs": [
+        "3-series",
+        "3-touring"
+      ],
+      "name": "BMW 3시리즈",
+      "source": "https://www.bmwfs.co.kr/kr/promotion/detail?idx=2215",
+      "items": [
+        {
+          "label": "넥스트 드라이브 스마트 운용리스",
+          "monthlyMax": 50,
+          "months": 3,
+          "totalMax": 150
+        }
+      ],
+      "points": [
+        "48개월 계약, M3를 제외한 3시리즈 모델 대상",
+        "30개월을 낸 뒤 다른 BMW로 바꾸면 중도해지 손해배상금 면제",
+        "바꿀 때 월 납입금 300만–500만 원 추가 지원 (차종별)"
+      ],
+      "note": "손해배상금 면제는 두 번째 BMW를 살 때만 적용됩니다. 차를 반납만 하면 비용이 나올 수 있습니다."
+    },
+    {
       "modelSlug": "5-series",
+      "slugs": [
+        "5-series"
+      ],
       "name": "BMW 5시리즈",
       "source": "https://www.bmw.co.kr/ko/finance/special-offer/financial-promotion/5-series-promotion.html",
       "items": [
         {
-          "label": "할부 구매 고객",
-          "monthlyMax": 30,
-          "months": 5,
-          "totalMax": 150
-        },
-        {
-          "label": "스마트 리스 이용 고객",
+          "label": "스마트 리스",
           "monthlyMax": 50,
           "months": 10,
           "totalMax": 500
+        },
+        {
+          "label": "스마트 할부·일반 할부",
+          "monthlyMax": 30,
+          "months": 5,
+          "totalMax": 150
         }
       ],
-      "note": "할부·리스의 지원은 서로 다른 프로그램입니다. 대상 트림, 지원 방식과 다른 혜택의 중복 적용은 상담 시 확인합니다."
+      "points": [
+        "할부 구매 시 19인치 윈터 휠·타이어 약 40% 할인 (616만 8천 원 → 370만 1천 원)"
+      ],
+      "note": "할부와 리스의 지원은 서로 다른 프로그램입니다. 대상 트림과 다른 혜택의 중복 적용은 상담 시 확인합니다."
     },
     {
       "modelSlug": "i5",
+      "slugs": [
+        "i5"
+      ],
       "name": "BMW i5",
       "source": "https://www.bmw.co.kr/ko/finance/special-offer/financial-promotion/special-offer-bmw-i-smart.html",
       "items": [
         {
-          "label": "할부 구매 고객",
-          "monthlyMax": 20,
-          "months": 5,
-          "totalMax": 100
-        },
-        {
-          "label": "스마트 리스 이용 고객",
+          "label": "스마트 리스",
           "monthlyMax": 52,
           "months": 10,
           "totalMax": 520
+        },
+        {
+          "label": "스마트 할부",
+          "monthlyMax": 20,
+          "months": 5,
+          "totalMax": 100
         }
       ],
+      "points": [
+        "1년 무제한 충전 또는 홈 충전기 설치 중 선택",
+        "1년 풀케어 프로그램"
+      ],
       "note": "공식 월 납입금 예시에는 지원금이 이미 반영되어 있습니다. 견적에서 지원금을 한 번 더 빼는 혜택으로 보시면 안 됩니다."
+    },
+    {
+      "modelSlug": "x3",
+      "slugs": [
+        "x3"
+      ],
+      "name": "BMW X3",
+      "source": "https://www.bmw.co.kr/ko/finance/special-offer/financial-promotion/x3-promotion.html",
+      "items": [
+        {
+          "label": "운용리스·렌트",
+          "monthlyMax": 50,
+          "months": 6,
+          "totalMax": 300
+        }
+      ],
+      "points": [
+        "일반 할부 이자율 1.86% · X3 20 xDrive M 스포츠, 선납 45%, 36개월",
+        "일반 할부 이자율 2.09% · X3 M50 xDrive 프로, 선납 57%, 36개월"
+      ],
+      "note": "이자율은 표시된 트림과 선납 조건 기준입니다. 다른 트림은 상담 시 확인합니다."
+    },
+    {
+      "modelSlug": "x5",
+      "slugs": [
+        "x5",
+        "x6",
+        "x7"
+      ],
+      "name": "X5(이전 세대)·X6·X7",
+      "source": "https://www.bmw.co.kr/ko/finance/special-offer/financial-promotion/bmw-x-family-promotion.html",
+      "items": [
+        {
+          "label": "스마트 리스",
+          "monthlyMax": 100,
+          "months": 5,
+          "totalMax": 500
+        }
+      ],
+      "points": [
+        "일반 할부 이자율 2.8% · X5 xDrive30d M 스포츠, 선납 42%, 36개월",
+        "일반 할부 이자율 2.87% · X6 xDrive30d M 스포츠, 선납 43%, 36개월",
+        "일반 할부 이자율 3.03% · X7 xDrive40i M 스포츠, 선납 52%, 36개월"
+      ],
+      "note": "공식 안내에 나온 X5는 이전 세대 xDrive30d입니다. 12월에 나온 신형 X5의 조건은 상담 시 확인합니다.",
+      "photo": "x6"
+    },
+    {
+      "modelSlug": "ix3",
+      "slugs": [
+        "ix3"
+      ],
+      "name": "신형 iX3",
+      "source": "https://www.bmw.co.kr/ko/finance/special-offer/financial-promotion/bmw-ix3-promotion.html",
+      "items": [],
+      "points": [
+        "중고차 가치 최대 63% 보장 (스마트 운용리스 36개월, 연 1만 km)",
+        "전기차 보조금 국비 285만 원, 서울시 85만 원 (할부 기준)",
+        "반납 시 차량 수리비 최대 100만 원 면제",
+        "50만 원 충전 카드",
+        "사전 예약(2026.03.19–07.05) 후 올해 출고하고 BMW 금융상품을 이용하면 풀케어 3년"
+      ],
+      "note": "보조금은 등록 지역과 예산 소진 여부에 따라 달라집니다."
+    },
+    {
+      "modelSlug": "ix1",
+      "slugs": [
+        "ix1",
+        "ix2",
+        "i4"
+      ],
+      "name": "iX1·iX2·i4",
+      "source": "https://www.bmw.co.kr/ko/finance/special-offer/financial-promotion/special-offer-bmw-i-smart.html",
+      "items": [
+        {
+          "label": "스마트 리스",
+          "monthlyMax": 40,
+          "months": 5,
+          "totalMax": 200
+        }
+      ],
+      "points": [
+        "50만 원 충전 카드",
+        "1년 풀케어 프로그램"
+      ],
+      "note": "공식 월 납입금 예시에는 리스 지원금과 보조금이 이미 반영되어 있습니다."
+    },
+    {
+      "modelSlug": "ix",
+      "slugs": [
+        "ix"
+      ],
+      "name": "BMW iX",
+      "source": "https://www.bmw.co.kr/ko/finance/special-offer/financial-promotion/special-offer-bmw-i-smart.html",
+      "items": [
+        {
+          "label": "스마트 리스",
+          "monthlyMax": 100,
+          "months": 5,
+          "totalMax": 500
+        }
+      ],
+      "points": [
+        "1년 무제한 충전 또는 홈 충전기 설치 중 선택",
+        "1년 풀케어 프로그램"
+      ],
+      "note": "공식 안내는 iX xDrive45 M 스포츠 기준입니다. 다른 트림은 상담 시 확인합니다."
+    },
+    {
+      "modelSlug": "xm",
+      "slugs": [
+        "xm"
+      ],
+      "name": "XM 레이블",
+      "source": "https://www.bmw.co.kr/ko/finance/special-offer/financial-promotion/special-offer-xm.html",
+      "items": [
+        {
+          "label": "스마트 리스·렌트",
+          "monthlyMax": 100,
+          "months": 8,
+          "totalMax": 800
+        }
+      ],
+      "points": [
+        "일반 할부 이자율 4.59% · 선납 40%, 36개월"
+      ],
+      "note": "공식 월 납입금 예시에는 리스 지원금이 이미 반영되어 있습니다."
     }
-  ]
+  ],
+  "pending": {
+    "note": "딜러 안내 자료에는 있으나 2026-12-26 공식 페이지에서 확인하지 못한 조건. 화면에 표시하지 않는다. 백경재 대리 확인 후 benefits로 옮긴다.",
+    "items": [
+      "신형 X5(G65) 50만 원 × 5개월, 최대 250만 원 / 스마트UP 잔가 지원 2%p",
+      "530e 52만 원 × 10개월, 최대 520만 원 / 할부 20만 원 × 5개월",
+      "8시리즈 100만 원 × 6개월, 최대 600만 원",
+      "법인 추가: UKL·KKL 50만 원, MKL 150만 원, GKL·M HP 200만 원",
+      "넥스트 드라이브 선납 10% 이상"
+    ]
+  }
 }

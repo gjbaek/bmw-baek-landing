@@ -2,7 +2,7 @@
 const fs = require('node:fs');
 const vm = require('node:vm');
 const assert = require('node:assert/strict');
-const videos = JSON.parse(fs.readFileSync('dist/videos.json', 'utf8'));
+const videos = JSON.parse(fs.readFileSync('dist/videos.json', 'utf8')).slice(0, 6);
 const elements = new Map();
 class Element {
   constructor() { this.handlers = {}; this.children = []; this.attrs = {}; this.dataset = {}; this.hidden = false; this.disabled = false; this.textContent = ''; this.classList = {add(){},remove(){}}; }

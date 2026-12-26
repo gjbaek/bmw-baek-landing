@@ -96,7 +96,7 @@ test('HTTP handler caches live responses, does not cache fallback, handles HEAD 
     const fallback = await request('GET');
     assert.equal(fallback.headers['Cache-Control'], 'no-store');
     assert.equal(JSON.parse(fallback.body).checkedAt, null);
-    for (const id of ['TvuWH4ZJGFQ', 'wWzw-OQ9CvM', 'b-wbgk1aP90']) assert.ok(JSON.parse(fallback.body).videos.some(v => v.id === id));
+    assert.deepEqual(JSON.parse(fallback.body).videos, require('../dist/videos.json'));
   } finally {
     global.fetch = originalFetch;
     if (originalKey === undefined) delete process.env.YOUTUBE_API_KEY; else process.env.YOUTUBE_API_KEY = originalKey;

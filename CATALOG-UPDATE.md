@@ -1,5 +1,15 @@
 # 모델 안내·구매 혜택 수정본
 
+## 2026-12-26 업데이트
+
+- 신형 X5(12/2 출시), 신형 7시리즈·i7(11/4 출시), iX3를 반영하고 메인 배너를 바꿨습니다. 이전 세대 X5는 12월 공식 가격표에 남아 있어 구분해서 같이 표시합니다.
+- `data/prices.json`: 2026년 12월 공식 가격표. 신형 X5 가격만 가격표에 없어 출시 발표 기준입니다. 카드의 '부터' 가격은 첫 번째 묶음의 최저가입니다.
+- `data/finance.json`: 12월 공식 혜택 10묶음. `slugs`는 혜택을 연결할 모델, `points`는 지원금 외 조건, `photo`는 카드 사진 모델입니다.
+- 혜택 근거: bmw.co.kr 금융 프로모션과 bmwfs.co.kr 프로모션 목록 1~3쪽. 이전 7시리즈, 넥스트 드라이브, 재구매 혜택은 bmwfs 목록에만 있으니 매달 2~3쪽까지 확인합니다. `finance.json`의 `pending`은 공식 확인이 안 된 조건이라 화면에 나오지 않습니다.
+- 인스타그램 주소를 @baek_bmw로 고쳤습니다(2026-12-26 프로필 확인).
+- 다음 달에 바꿀 곳: `data/finance.json`, `data/prices.json`, `scripts/site_sections.py`의 `home_sections` 상단 네 줄과 `PROMO_VIDEO`, `scripts/new_model_preview.py`의 메인 버튼 문구, `dist/videos.json`.
+- 유튜브 공개 피드가 이 채널에서 503을 반환해 자동 갱신이 멈춰 있습니다. Vercel에 `YOUTUBE_API_KEY`를 등록하면 공식 API로 다시 갱신됩니다.
+
 최종 수정 2026-09-30 / 작업 브랜치 `codex/model-catalog-finance`
 
 ## 최종 화면

@@ -34,7 +34,7 @@
 - 유튜브: https://www.youtube.com/@bmw_gjbaek (제공된 명함 QR의 리디렉션으로 확인)
 - 카카오톡 상담: https://open.kakao.com/o/stXSvxki
 - 네이버 블로그: https://blog.naver.com/back03278
-- 인스타그램: https://www.instagram.com/bmw_gjbaek/
+- 인스타그램: https://www.instagram.com/baek_bmw/
 
 전화와 문자 링크는 기기의 기본 앱으로 연결합니다. 이 사이트 자체에서는 상담 내용을 저장하거나 전송하지 않습니다. 앱 실행 및 실제 통화·문자 발송은 방문자가 진행합니다. 카카오톡과 SNS는 제공된 주소로 새 창에서 연결됩니다. 자체 분석·광고 스크립트는 추가하지 않았습니다. 영상 썸네일은 YouTube에서 로드하며, 재생 또는 목록 선택 시 YouTube API와 `youtube-nocookie.com` 임베드를 불러옵니다. 영상 재생에는 YouTube의 서비스와 정책이 적용됩니다.
 
